@@ -1,0 +1,2 @@
+export const dynamic='force-dynamic';
+export async function GET(){const ready=Boolean(process.env.OPENAI_API_KEY&&process.env.APP_ACCESS_TOKEN);return Response.json({demo:!ready,authRequired:ready,model:ready?(process.env.OPENAI_MODEL||'gpt-4.1-mini'):'Tool-only demo',searchMode:process.env.TAVILY_API_KEY?'Web search':'Wikipedia',persistence:Boolean(process.env.SUPABASE_URL&&process.env.SUPABASE_SERVICE_ROLE_KEY)});}

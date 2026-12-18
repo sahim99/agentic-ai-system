@@ -1,40 +1,8 @@
-# Python
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-MANIFEST
-
-# Virtual Environments
-venv/
-env/
-ENV/
-
-# Environment Variables
-.env
-.env.local
-
-# IDEs
-.vscode/
-.idea/
-
-# Custom Logs & Artifacts
+node_modules/
+.next/
+out/
+.env*
+!.env.example
 *.log
-test_*.txt
-*.sqlite
+.vercel/
+.DS_Store
