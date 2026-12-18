@@ -6,6 +6,12 @@ An interactive multi-agent workbench built with Next.js and React. Orbit turns a
 
 ![Next.js](https://img.shields.io/badge/Next.js-16-black?logo=nextdotjs) ![React](https://img.shields.io/badge/React-19-149eca?logo=react) ![Tests](https://img.shields.io/badge/tests-6%20passing-22c55e)
 
+## Live demo
+
+[Launch Orbit on Vercel](https://agentic-ai-system-delta.vercel.app/) · [Source code](https://github.com/sahim99/agentic-ai-system)
+
+The production demo was verified with a real calculation and Wikipedia retrieval. Protected model mode and Supabase persistence require configuration.
+
 ## Workspace
 
 <!-- Actual screenshots captured from the running Next.js application. -->
